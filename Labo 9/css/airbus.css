@@ -69,11 +69,6 @@ main figure:first-child img{
     margin-right: 20px;
     margin-top: 20px;
 }
-main section:last-child {
-    display: grid;
-    grid-template-columns: repeat(3, 240px);
-    background-color: #999999;
-}
 .foto img{
     width: 180px;
     height: 180px;
