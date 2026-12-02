@@ -1,0 +1,17 @@
+.row div {
+    border: 1px solid black;
+    padding: 20px;
+    text-align: center;
+    width: 100%;
+}
+
+@media (min-width: 786px) {
+.row > div{
+    width: 50%;
+}
+}
+@media (min-width: 992px) {
+.row > div{
+    width: 25%;
+}
+}
