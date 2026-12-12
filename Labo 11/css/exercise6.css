@@ -1,0 +1,80 @@
+main {
+    grid-template-columns: repeat(3, 1fr);
+    display: grid;
+}
+
+main .block{
+    padding:20px;
+    color: white;
+    font-size: 4em;
+    font-weight:bold;
+    text-align:center;
+    grid-column: 1 / 4;
+}
+
+.block.block2{
+    background-color: #146c43;
+    grid-row: 1;
+}
+
+.block.block1{
+    background-color: black;
+    grid-row: 2;
+}
+.block.block3{
+    background-color: #234575;
+    grid-row: 3;
+}
+.block.block4{
+    background-color: yellow;
+    grid-row: 4;
+}
+@media screen and (min-width: 773px) {
+    .block.block2 {
+        background-color: #146c43;
+        grid-column: 1/4;
+        grid-row: 3;
+    }
+
+    .block.block1 {
+        background-color: black;
+        grid-row: 1;
+    }
+
+    .block.block3 {
+        background-color: #234575;
+        grid-column: 1/4;
+        grid-row: 2;
+    }
+
+    .block.block4 {
+        background-color: yellow;
+        grid-column: 1/4;
+        grid-row: 4;
+    }
+}
+@media screen and (min-width: 993px) {
+    .block.block2 {
+        background-color: #146c43;
+        grid-column: 1/4;
+        grid-row: 2;
+    }
+
+    .block.block1 {
+        background-color: black;
+        grid-column: 1/4;
+        grid-row: 1;
+    }
+
+    .block.block3 {
+        background-color: #234575;
+        grid-column: 1/2;
+        grid-row: 3;
+    }
+
+    .block.block4 {
+        background-color: yellow;
+        grid-column: 2/4;
+        grid-row: 3;
+    }
+}

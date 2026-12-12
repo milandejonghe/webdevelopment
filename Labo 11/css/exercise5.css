@@ -1,0 +1,45 @@
+.container{
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    display: grid;
+    gap: 5px;
+}
+
+.container .block{
+    padding:20px;
+    color: white;
+    font-size: 4em;
+    font-weight:bold;
+    text-align:center;
+}
+
+.block.block1{
+    grid-column: span 3;
+    background-color:  black;
+}
+.block.block2{
+    grid-row: span 2;
+background-color: red;
+}
+.block.block3{
+    background-color: blue;
+}
+.block.block4{
+    background-color: green;
+}
+.block.block5{
+    grid-column: span 2;
+    background-color: yellow;
+}
+.block.block6{
+    grid-column: span 2;
+    background-color: brown;
+}
+.block.block7{
+
+    background-color: #6c757d;
+}
+.block.block8{
+    grid-column: span 3;
+    background-color: #146c43;
+}
